@@ -1,0 +1,48 @@
+seed: 0
+seeds: [0, 1, 2, 3, 4]
+cluster:
+  num_nodes: 500
+  state_dim: 12500
+  history_window: 10
+  step_interval_sec: 30.0
+  goodput_max: 1.0
+  heterogeneity_sigma: 0.25
+  bandwidth_capacity_gbps: 100.0
+vae:
+  latent_dim: 100
+  encoder_hidden: [2048, 512, 256]
+  decoder_hidden: [256, 512, 2048]
+  lr: 1.0e-4
+  batch_size: 256
+  pretrain_epochs: 10
+  finetune_interval_episodes: 20
+  finetune_epochs: 5
+  spectral_norm: false
+  spectral_bound_c: 1.0
+ppo:
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_epsilon: 0.2
+  actor_hidden: [256, 256]
+  critic_hidden: [256, 256]
+  lr: 3.0e-4
+  batch_size: 4096
+  update_epochs: 10
+  entropy_coef: 0.01
+  total_steps: 2000000
+  episode_length: 60
+  max_episodes: 1500
+cmdp:
+  latency_target_ms: 100.0
+  d_lat: 0.01
+  d_net: 0.05
+  alpha_lambda: 0.01
+  lambda_max: 10.0
+reward:
+  eta_1: 1.0
+  eta_2: 0.5
+evaluation:
+  burst_qps_start: 1000.0
+  burst_qps_peak: 8000.0
+  ramp_minutes: 5.0
+  hold_minutes: 10.0
