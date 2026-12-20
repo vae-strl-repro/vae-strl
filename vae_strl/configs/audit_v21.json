@@ -1,0 +1,6 @@
+{
+  "manuscript": "VAE-STRL_JSA_Manuscript_3.docx",
+  "supplement": "VAE-STRL_Supplementary_File_S1_v5.docx",
+  "package_version": "vae_strl_v4",
+  "audit_status": "Eq. (8) hinge penalty fixed; evaluate.py config lookup hardened; paper v21/v3 & S1 v5 aligned"
+}

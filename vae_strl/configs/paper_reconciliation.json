@@ -1,0 +1,55 @@
+{
+  "paper_version": "VAE-STRL_JSA_Manuscript_3.docx (v21 aligned)",
+  "figures": {
+    "fig1": {
+      "file": "fig1_architecture.png",
+      "caption": "Figure 1. Architecture of VAE-STRL."
+    },
+    "fig2": {
+      "file": "fig2_dual_multipliers.png",
+      "caption": "Figure 2. Trajectories of the dual multipliers \u03bb_lat and \u03bb_net during transient bursts."
+    },
+    "fig3": {
+      "file": "fig3_emulator_fidelity.png",
+      "caption": "Figure 3. Emulator fidelity at 16 GPUs (testbed vs. emulator, 5-seed mean \u00b1 std)."
+    },
+    "fig4": {
+      "file": "fig4_latent_sensitivity.png",
+      "caption": "Figure 4. Sensitivity to the latent dimension d."
+    }
+  },
+  "raw_state_configurations": {
+    "table3_config3": {
+      "p99_ms": 104.8,
+      "sla_pct": 1.2,
+      "util_pct": 78.5,
+      "note": "Standalone evaluation Config-3"
+    },
+    "table6_raw_ppo": {
+      "grad_variance": 2.48,
+      "p99_ms": 134.5,
+      "sla_pct": 1.42,
+      "budget": "1500x60"
+    },
+    "table7_matched_budget_ref": {
+      "latency_ms": 115.0,
+      "sla_pct": 1.1,
+      "budget": "1500x60 (5 seeds, eta_lambda=0.01)"
+    },
+    "table8_reduced_budget_wo_vae": {
+      "latency_ms": 185.0,
+      "sla_pct": 2.9,
+      "budget": "750 episodes / 45000 steps (standalone)"
+    }
+  },
+  "theorem1_proxy": {
+    "eta_lambda": 0.01,
+    "B_c": 1.8,
+    "product": 0.018,
+    "drift": 0.0667,
+    "slater": 0.0324,
+    "total": 0.0991
+  },
+  "supplement_version": "VAE-STRL_Supplementary_File_S1_v5.docx",
+  "code_package": "vae_strl_v4.zip"
+}
